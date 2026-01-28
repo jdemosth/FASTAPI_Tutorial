@@ -12,3 +12,12 @@ def root():
 @app.get("/health")
 def health():
     return {"Status":"ok"}
+
+
+@app.get("/greet/{name}")
+def greet(name:str):
+    return {"Message":f"Hello {name}"}
+
+@app.get("/version")
+def version():
+    return {"Message":"0.1.0"}
